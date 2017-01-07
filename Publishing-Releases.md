@@ -40,4 +40,6 @@ Please note that `sbt sonatypeRelease` does the following:
 ```sbt
 sbt sonatypeClose
 sbt sonatypePromote
-```                 
+```               
+
+(4) Add a release on github: https://github.com/fulcrumgenomics/dagr/releases
